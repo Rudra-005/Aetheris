@@ -387,7 +387,7 @@ This project is developed for educational and demonstration purposes.
 
 <div align="center">
 
-**Built with ❤️ using React, FastAPI, and XGBoost**
+**Built with React, FastAPI, and XGBoost**
 
 *Aetheris — Intelligent Surgical Care, Reimagined*
 
